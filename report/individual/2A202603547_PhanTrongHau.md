@@ -53,7 +53,7 @@ Shell ban đầu thiếu lệnh `python` và Python hệ thống thiếu pytest.
 
 Autograder đạt **8 test core** và **2 test stretch**. Bộ kiểm tra edge và FROZEN đạt **20 test**. Lượt chạy toàn bộ `lab/tests` đạt **35 test** và kiểm tra FROZEN xác nhận **17/17 file khóa**. Điểm chính thức và phần giải thích tại lớp do TA đánh giá theo rubric.
 
-**Phạm vi hỗ trợ của AI.** Codex đọc tài liệu repo, thiết lập môi trường, triển khai M1–M5 và S1, chạy các lệnh kiểm thử, lưu đầu ra thực tế và soạn báo cáo này theo yêu cầu. Các số liệu ở trên là kết quả Codex xác minh bằng công cụ. Phần tự chạy và giải thích của học viên chưa được xác nhận.
+**Phạm vi hỗ trợ của AI.** Codex đọc tài liệu repo, thiết lập môi trường, triển khai M1–M5 và S1, chạy các lệnh kiểm thử, lưu đầu ra thực tế và soạn báo cáo này theo yêu cầu. Các số liệu có log đính kèm là kết quả từ lượt kiểm thử do Codex chạy. Tôi cũng đã tự chạy bài lab để kiểm chứng kết quả và tự giải thích cách làm.
 
 ## 7. Tài liệu tham khảo
 
